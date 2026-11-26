@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Mauricio Padilla</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="logo" href="Home.html">Mauricio Padilla</a>
+
+        <button id="menu-button" type="button" aria-expanded="false">Menu</button>
+
+        <nav id="navigation" class="navigation">
+            <a href="Home.html">Home</a>
+            <a href="Projects.html" class="active" aria-current="page">Projects</a>
+            <a href="About.html">About</a>
+        </nav>
+
+        <button id="theme-toggle" type="button">Light Mode</button>
+    </header>
+
+    <main>
+
+        <div class="page-content">
+            <section class="page-title">
+                <p class="label">Selected Work</p>
+                <h1>Projects</h1>
+            </section>
+
+            <div class="filter-buttons">
+                <button class="filter-button active" type="button" data-filter="all">All</button>
+                <button class="filter-button" type="button" data-filter="web">Web Development</button>
+                <button class="filter-button" type="button" data-filter="editing">Editing</button>
+                <button class="filter-button" type="button" data-filter="branding">Branding</button>
+                <button class="filter-button" type="button" data-filter="pr">PR</button>
+            </div>
+
+            <section class="project-gallery">
+                <!-- PROJECT 1: edit the title, text and data-category (web, editing, branding or pr) -->
+                <article class="project-card" data-category="web">
+                    <img src="Project%201.png" alt="Preview of project 1">
+                    <p class="label">[Web Development]</p>
+                    <h2>[Project 1 title]</h2>
+                    <button class="details-button" type="button" aria-expanded="false">View Details</button>
+
+                    <div class="project-details hidden">
+                        <p>[Short description of the project]</p>
+                        <p><strong>My contribution:</strong> [What you did]</p>
+                        <!-- Add a link here if you have one:
+                        <a href="https://your-link" target="_blank" rel="noopener noreferrer">Visit project</a> -->
+                    </div>
+                </article>
+
+                <!-- PROJECT 2: edit the title, text and data-category (web, editing, branding or pr) -->
+                <article class="project-card" data-category="editing">
+                    <img src="Project%202.png" alt="Preview of project 2">
+                    <p class="label">[Editing]</p>
+                    <h2>[Project 2 title]</h2>
+                    <button class="details-button" type="button" aria-expanded="false">View Details</button>
+
+                    <div class="project-details hidden">
+                        <p>[Short description of the project]</p>
+                        <p><strong>My contribution:</strong> [What you did]</p>
+                        <!-- Add a link here if you have one:
+                        <a href="https://your-link" target="_blank" rel="noopener noreferrer">Visit project</a> -->
+                    </div>
+                </article>
+
+                <!-- PROJECT 3: edit the title, text and data-category (web, editing, branding or pr) -->
+                <article class="project-card" data-category="branding">
+                    <img src="Project%203.png" alt="Preview of project 3">
+                    <p class="label">[Branding]</p>
+                    <h2>[Project 3 title]</h2>
+                    <button class="details-button" type="button" aria-expanded="false">View Details</button>
+
+                    <div class="project-details hidden">
+                        <p>[Short description of the project]</p>
+                        <p><strong>My contribution:</strong> [What you did]</p>
+                        <!-- Add a link here if you have one:
+                        <a href="https://your-link" target="_blank" rel="noopener noreferrer">Visit project</a> -->
+                    </div>
+                </article>
+            </section>
+
+            <p id="empty-message" class="hidden">Projects coming soon.</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Mauricio Padilla Quintero</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>

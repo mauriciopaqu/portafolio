@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Mauricio Padilla</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="logo" href="Home.html">Mauricio Padilla</a>
+
+        <button id="menu-button" type="button" aria-expanded="false">Menu</button>
+
+        <nav id="navigation" class="navigation">
+            <a href="Home.html" class="active" aria-current="page">Home</a>
+            <a href="Projects.html">Projects</a>
+            <a href="About.html">About</a>
+        </nav>
+
+        <button id="theme-toggle" type="button">Light Mode</button>
+    </header>
+
+    <main>
+
+        <!-- HERO: picture on the right, text on the left -->
+        <section class="hero">
+            <img class="hero-image" src="homepagepicture.jpg" alt="Portrait of Mauricio Padilla">
+
+            <div class="hero-text">
+                <p class="label">Hello, I'm</p>
+                <h1>Mauricio <span>Padilla</span></h1>
+                <p class="hero-role">Marketing and Digital Media Specialist</p>
+                <a class="main-button" href="Projects.html">View My Work</a>
+            </div>
+        </section>
+
+        <div class="page-content">
+
+            <section class="split-section">
+                <h2>Biography</h2>
+                <div>
+                    <p class="large-text">
+                        I am a Colombian student living in Toronto, Canada, with an
+                        interest in creativity, storytelling and digital media.
+                    </p>
+                    <p>
+                        I have studied social communication, journalism and marketing.
+                        I enjoy exploring different ways to communicate ideas, create
+                        content and connect with audiences.
+                    </p>
+                </div>
+            </section>
+
+            <section class="split-section">
+                <h2>Skills &amp; Experience</h2>
+                <ul class="skill-list">
+                    <li>Writing, research and translation</li>
+                    <li>Photography, audio and video editing</li>
+                    <li>Graphic design and content production</li>
+                    <li>Social media and digital marketing</li>
+                    <li>Internal and external communications</li>
+                    <li>Stakeholder management, data analysis and reporting</li>
+                </ul>
+            </section>
+
+            <section class="split-section">
+                <h2>Get in Touch</h2>
+
+                <!-- novalidate: script.js checks the fields instead of the browser -->
+                <form id="contact-form" novalidate>
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5"></textarea>
+
+                    <p id="form-message" aria-live="polite"></p>
+                    <a id="email-link" class="hidden" href="mailto:mauriciopaqu@gmail.com">Open your email app to send it</a>
+
+                    <button class="main-button" type="submit">Check Message</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Mauricio Padilla Quintero</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
