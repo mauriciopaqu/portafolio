@@ -119,3 +119,40 @@ if (contactForm) {
         }
     });
 }
+
+// IMAGE POP-UP (only on the Projects page)
+const popup = document.getElementById("popup");
+
+if (popup) {
+    const popupImage = document.getElementById("popup-image");
+    const popupTitle = document.getElementById("popup-title");
+    const popupText = document.getElementById("popup-text");
+    const popupClose = document.getElementById("popup-close");
+
+    for (let i = 0; i < projectCards.length; i++) {
+        const image = projectCards[i].querySelector("img");
+
+        image.addEventListener("click", function () {
+            // Copy the image and title from the card that was clicked
+            popupImage.src = image.src;
+            popupImage.alt = image.alt;
+            popupTitle.textContent = projectCards[i].querySelector("h2").textContent;
+
+            // Empty the old text, then copy each paragraph from the card
+            popupText.textContent = "";
+            const paragraphs = projectCards[i].querySelectorAll(".project-details p");
+
+            for (let j = 0; j < paragraphs.length; j++) {
+                const paragraph = document.createElement("p");
+                paragraph.textContent = paragraphs[j].textContent;
+                popupText.appendChild(paragraph);
+            }
+
+            popup.classList.remove("hidden");
+        });
+    }
+
+    popupClose.addEventListener("click", function () {
+        popup.classList.add("hidden");
+    });
+}
