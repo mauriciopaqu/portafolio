@@ -114,7 +114,7 @@ if (contactForm) {
 
             // Put the message into an email draft
             const text = message + "\n\nFrom: " + name + " (" + email + ")";
-            emailLink.href = "mailto:mauriciopaqu@gmail.com?subject=Portfolio message&body=" + encodeURIComponent(text);
+            emailLink.href = "mailto:mauriciopaqu@gmail.com?subject=Portfolio%20message&body=" + encodeURIComponent(text);
             emailLink.classList.remove("hidden");
         }
     });
