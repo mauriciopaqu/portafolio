@@ -250,6 +250,7 @@ textarea {
     flex: 1 1 280px;
     max-width: 370px;
     padding: 16px 16px 24px;
+    background-color: #17131f;
     border: 1px solid rgba(167, 123, 255, 0.3);
     transition: transform 0.3s, box-shadow 0.3s;
 }
