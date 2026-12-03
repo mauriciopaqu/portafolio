@@ -291,6 +291,21 @@ body.light-mode {
     color: #1c1826;
     background-color: #f6f4fa;
 }
+/* PROJECT CARDS IN LIGHT MODE */
+body.light-mode .project-card {
+    background-color: #ffffff;
+    color: #1c1826;
+    border-color: rgba(91, 47, 192, 0.3);
+}
+
+body.light-mode .project-card h2,
+body.light-mode .project-card p {
+    color: #1c1826;
+}
+
+body.light-mode .project-card .label {
+    color: #5b2fc0;
+}
 
 body.light-mode a,
 body.light-mode .label,
