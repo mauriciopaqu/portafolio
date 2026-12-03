@@ -255,7 +255,7 @@ textarea {
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
+    transform: scale(1.15);
     box-shadow: 0 0 34px rgba(139, 92, 246, 0.3);
 }
 
