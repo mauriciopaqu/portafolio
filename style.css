@@ -247,6 +247,7 @@ textarea {
 }
 
 .project-card {
+    position: relative;
     flex: 1 1 280px;
     max-width: 370px;
     padding: 16px 16px 24px;
@@ -256,8 +257,9 @@ textarea {
 }
 
 .project-card:hover {
-    transform: scale(1.15);
+    transform: scale(1.03);
     box-shadow: 0 0 34px rgba(139, 92, 246, 0.3);
+    z-index: 10;
 }
 
 .project-card img {
